@@ -1,0 +1,13 @@
+# Enforce apex canonical domain on Cloudflare Pages
+https://www.moniptvbelgique4k.com/* https://moniptvbelgique4k.com/:splat 301
+
+# Prevent duplicate /index.html paths and enforce clean trailing slashes
+/index.html / 301
+/blog /blog/ 301
+/blog/index.html /blog/ 301
+/installation-firestick-android /installation-firestick-android/ 301
+/installation-firestick-android/index.html /installation-firestick-android/ 301
+/installation-lg-roku /installation-lg-roku/ 301
+/installation-lg-roku/index.html /installation-lg-roku/ 301
+/installation-apple-windows /installation-apple-windows/ 301
+/installation-apple-windows/index.html /installation-apple-windows/ 301
